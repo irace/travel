@@ -44,7 +44,7 @@ With Google Chrome installed, run `npx playwright install webkit`. Start `npm ru
 
 Use `node pan-check.mjs` to compare panning at the initial and widest zoom. Use `node bench.mjs` against the development server to compare simulated globe rotation with idle frame intervals.
 
-Every push to `main` runs the [Pages workflow](.github/workflows/pages.yml) on Node 24. It runs `npm ci` and `npm run build`, then publishes `dist/` to [travel.irace.dev](https://travel.irace.dev/). Check [deployment status](https://github.com/irace/travel/actions/workflows/pages.yml) or rerun the workflow there. The original site remains on `gh-pages` and the previous compiled site on `travel-site`.
+Every push to `main` runs the [Pages workflow](.github/workflows/pages.yml) on Node 24. It runs `npm ci` and `npm run build`, then publishes `dist/` to [travel.irace.dev](https://travel.irace.dev/). Check [deployment status](https://github.com/irace/travel/actions/workflows/pages.yml) or rerun the workflow there. The original site remains on `gh-pages`.
 
 Anyone can read the entire bundled JSON, including notes and names, regardless of the selected filter.
 
