@@ -1,0 +1,1879 @@
+[
+  {
+    "name": "Halifax",
+    "country": "CAN",
+    "coordinates": [
+      -63.57532,
+      44.648862
+    ],
+    "visits": [
+      {
+        "date": "2002",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Nova Scotia",
+    "country": "CAN",
+    "coordinates": [
+      -63.744311,
+      44.681987
+    ],
+    "visits": [
+      {
+        "date": "2002",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "St. John",
+    "country": "CAN",
+    "coordinates": [
+      -66.063308,
+      45.273315
+    ],
+    "visits": [
+      {
+        "date": "2002",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Montreal",
+    "country": "CAN",
+    "coordinates": [
+      -73.567256,
+      45.501689
+    ],
+    "visits": [
+      {
+        "date": "fall 2004",
+        "description": "With BC friends"
+      },
+      {
+        "date": "October 2014",
+        "description": "For the Çingleton (http://cingleton.com) conference"
+      }
+    ]
+  },
+  {
+    "name": "Prague",
+    "country": "CZE",
+    "coordinates": [
+      14.4378,
+      50.075538
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Atlantis",
+    "country": "BHS",
+    "coordinates": [
+      -77.324406,
+      25.077397
+    ],
+    "visits": [
+      {
+        "date": "2003",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Cape Town",
+    "country": "ZAF",
+    "coordinates": [
+      18.424055,
+      -33.924869
+    ],
+    "visits": [
+      {
+        "date": "December 2017",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Timbavati Game Reserve",
+    "country": "ZAF",
+    "coordinates": [
+      31.339521,
+      -24.373173
+    ],
+    "visits": [
+      {
+        "date": "December 2017",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Paris",
+    "country": "FRA",
+    "coordinates": [
+      2.352222,
+      48.856614
+    ],
+    "visits": [
+      {
+        "date": "May 2008",
+        "with": [
+          "Eddie"
+        ],
+        "description": "Traveling with Eddie"
+      },
+      {
+        "date": "June 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Versailles",
+    "country": "FRA",
+    "coordinates": [
+      2.130122,
+      48.801408
+    ],
+    "visits": [
+      {
+        "date": "June 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Munich",
+    "country": "DEU",
+    "coordinates": [
+      11.581981,
+      48.135125
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "London",
+    "country": "GBR",
+    "coordinates": [
+      -0.127758,
+      51.507351
+    ],
+    "visits": [
+      {
+        "date": "May 2008",
+        "with": [
+          "Eddie"
+        ],
+        "description": "Traveling with Eddie"
+      }
+    ]
+  },
+  {
+    "name": "Costa Navarino",
+    "country": "GRC",
+    "coordinates": [
+      21.656628,
+      36.956091
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy, July 2014 (Costa’s wedding)"
+      }
+    ]
+  },
+  {
+    "name": "Zakynthos",
+    "country": "GRC",
+    "coordinates": [
+      20.898827,
+      37.78816
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy, July 2014 (Costa’s wedding)"
+      }
+    ]
+  },
+  {
+    "name": "Athens",
+    "country": "GRC",
+    "coordinates": [
+      23.72936,
+      37.983917
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy, July 2014 (Costa’s wedding)"
+      }
+    ]
+  },
+  {
+    "name": "Rome",
+    "country": "ITA",
+    "coordinates": [
+      12.496366,
+      41.902783
+    ],
+    "visits": [
+      {
+        "date": "May 2008",
+        "with": [
+          "Eddie"
+        ],
+        "description": "Traveling with Eddie"
+      },
+      {
+        "date": "June 2012",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Cinque Terre",
+    "country": "ITA",
+    "coordinates": [
+      9.712391,
+      44.128109
+    ],
+    "visits": [
+      {
+        "date": "May 2008",
+        "with": [
+          "Eddie"
+        ],
+        "description": "Traveling with Eddie"
+      }
+    ]
+  },
+  {
+    "name": "Florence",
+    "country": "ITA",
+    "coordinates": [
+      11.248001,
+      43.771033
+    ],
+    "visits": [
+      {
+        "date": "June 2012",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Pisa",
+    "country": "ITA",
+    "coordinates": [
+      10.401689,
+      43.722839
+    ],
+    "visits": [
+      {
+        "date": "June 2012",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Venice",
+    "country": "ITA",
+    "coordinates": [
+      12.315515,
+      45.440847
+    ],
+    "visits": [
+      {
+        "date": "June 2012",
+        "with": [
+          "Family"
+        ],
+        "description": "Vacation with family"
+      }
+    ]
+  },
+  {
+    "name": "Marrakech",
+    "country": "MAR",
+    "coordinates": [
+      -8.008889,
+      31.63
+    ],
+    "visits": [
+      {
+        "date": "September 2012",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Amsterdam",
+    "country": "NLD",
+    "coordinates": [
+      4.895168,
+      52.370216
+    ],
+    "visits": [
+      {
+        "date": "May 2008",
+        "with": [
+          "Eddie"
+        ],
+        "description": "Traveling with Eddie"
+      }
+    ]
+  },
+  {
+    "name": "Barcelona",
+    "country": "ESP",
+    "coordinates": [
+      2.173403,
+      41.385064
+    ],
+    "visits": [
+      {
+        "date": "September 2012",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Stockholm",
+    "country": "SWE",
+    "coordinates": [
+      18.068581,
+      59.329323
+    ],
+    "visits": [
+      {
+        "date": "July 2014",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Galway",
+    "country": "IRL",
+    "coordinates": [
+      -9.056791,
+      53.270668
+    ],
+    "visits": [
+      {
+        "date": "April 2017",
+        "description": "Kevin Foote’s bachelor party"
+      }
+    ]
+  },
+  {
+    "name": "Dublin",
+    "country": "IRL",
+    "coordinates": [
+      -6.26031,
+      53.349805
+    ],
+    "visits": [
+      {
+        "date": "April 2017",
+        "description": "Kevin Foote’s bachelor party"
+      }
+    ]
+  },
+  {
+    "name": "Inishmore",
+    "country": "IRL",
+    "coordinates": [
+      -9.719664,
+      53.128872
+    ],
+    "visits": [
+      {
+        "date": "April 2017",
+        "description": "Kevin Foote’s bachelor party"
+      }
+    ]
+  },
+  {
+    "name": "Siem Reap",
+    "country": "KHM",
+    "coordinates": [
+      103.859722,
+      13.362222
+    ],
+    "visits": [
+      {
+        "date": "June 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Bangkok",
+    "country": "THA",
+    "coordinates": [
+      100.501765,
+      13.756331
+    ],
+    "visits": [
+      {
+        "date": "May 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Chiang Mai",
+    "country": "THA",
+    "coordinates": [
+      98.981716,
+      18.706064
+    ],
+    "visits": [
+      {
+        "date": "June 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Koh Samui",
+    "country": "THA",
+    "coordinates": [
+      100.013593,
+      9.512017
+    ],
+    "visits": [
+      {
+        "date": "June 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Hanoi",
+    "country": "VNM",
+    "coordinates": [
+      105.83416,
+      21.027764
+    ],
+    "visits": [
+      {
+        "date": "May 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Halong Bay",
+    "country": "VNM",
+    "coordinates": [
+      107.491349,
+      21.062346
+    ],
+    "visits": [
+      {
+        "date": "May 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Hoi An",
+    "country": "VNM",
+    "coordinates": [
+      108.338047,
+      15.880058
+    ],
+    "visits": [
+      {
+        "date": "June 2015",
+        "description": "Honeymoon"
+      }
+    ]
+  },
+  {
+    "name": "Scottsdale",
+    "country": "USA",
+    "state": "AZ",
+    "coordinates": [
+      -111.926052,
+      33.49417
+    ],
+    "visits": [
+      {
+        "date": "February 2015",
+        "description": "Danielle Fertig’s wedding"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -122.419416,
+      37.774929
+    ],
+    "visits": [
+      {
+        "date": "October 2011",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      },
+      {
+        "date": "June 2013",
+        "description": "WWDC"
+      },
+      {
+        "date": "February 2015",
+        "description": "Visiting Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Napa",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -122.286865,
+      38.297538
+    ],
+    "visits": [
+      {
+        "date": "October 2011",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Santa Monica",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -118.491191,
+      34.019454
+    ],
+    "visits": [
+      {
+        "date": "2013",
+        "description": "Stayed here for the 2013 Boston College at USC Trojans game"
+      }
+    ]
+  },
+  {
+    "name": "Hollywood",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -118.328661,
+      34.092809
+    ],
+    "visits": [
+      {
+        "date": "fall 2013",
+        "description": "Visited in fall 2013"
+      }
+    ]
+  },
+  {
+    "name": "Sonoma",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -122.458036,
+      38.291859
+    ],
+    "visits": [
+      {
+        "date": "October 2011",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Palm Springs",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -116.545292,
+      33.830296
+    ],
+    "visits": [
+      {
+        "date": "February 2015",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Vacation with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Dana Point",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -117.698107,
+      33.466972
+    ],
+    "visits": [
+      {
+        "date": "February 2015",
+        "with": [
+          "Tracy",
+          "Liz",
+          "Chris Cutrano"
+        ],
+        "description": "Stopped for lunch with Tracy and Liz and Chris Cutrano"
+      }
+    ]
+  },
+  {
+    "name": "Mohegan Sun",
+    "country": "USA",
+    "state": "CT",
+    "coordinates": [
+      -72.110095,
+      41.43169
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Woodbury",
+    "country": "USA",
+    "state": "CT",
+    "coordinates": [
+      -73.209002,
+      41.54454
+    ],
+    "visits": [
+      {
+        "date": "September 2016",
+        "description": "Day trip"
+      }
+    ]
+  },
+  {
+    "name": "Denver",
+    "country": "USA",
+    "state": "CO",
+    "coordinates": [
+      -104.990251,
+      39.739236
+    ],
+    "visits": [
+      {
+        "date": "April 2013",
+        "with": [
+          "Costa",
+          "Abbey"
+        ],
+        "description": "Visited Joe with Costa and Abbey"
+      }
+    ]
+  },
+  {
+    "name": "Boulder",
+    "country": "USA",
+    "state": "CO",
+    "coordinates": [
+      -105.270546,
+      40.014986
+    ],
+    "visits": [
+      {
+        "date": "April 2013",
+        "with": [
+          "Costa",
+          "Abbey"
+        ],
+        "description": "Visited Joe with Costa and Abbey"
+      }
+    ]
+  },
+  {
+    "name": "Newark",
+    "country": "USA",
+    "state": "DE",
+    "coordinates": [
+      -75.454136,
+      38.634394
+    ],
+    "visits": [
+      {
+        "date": "fall 2009",
+        "description": "Visited Meghan and Erin"
+      }
+    ]
+  },
+  {
+    "name": "Palm City",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -80.266159,
+      27.167827
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Orlando",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -81.379236,
+      28.538335
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Fort Lauderdale",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -80.137317,
+      26.122439
+    ],
+    "visits": [
+      {
+        "date": "2010",
+        "description": "Numerous times since 2010 to visit Tracy’s parents"
+      }
+    ]
+  },
+  {
+    "name": "Miami",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -80.19179,
+      25.76168
+    ],
+    "visits": [
+      {
+        "date": "October 2010",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Trip with Tracy’s work"
+      }
+    ]
+  },
+  {
+    "name": "Atlanta",
+    "country": "USA",
+    "state": "GA",
+    "coordinates": [
+      -84.387982,
+      33.748995
+    ],
+    "visits": [
+      {
+        "date": "November 2007",
+        "description": "Visited prior to attending Boston College at Clemson"
+      }
+    ]
+  },
+  {
+    "name": "Savannah",
+    "country": "USA",
+    "state": "GA",
+    "coordinates": [
+      -81.099834,
+      32.083541
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Chicago",
+    "country": "USA",
+    "state": "IL",
+    "coordinates": [
+      -87.629798,
+      41.878114
+    ],
+    "visits": [
+      {
+        "date": "August 2007",
+        "description": "Visisted Dave Brace"
+      },
+      {
+        "date": "October 2007",
+        "description": "Boston College at Notre Dame"
+      },
+      {
+        "date": "August 2012",
+        "description": "Dave Brace’s wedding"
+      }
+    ]
+  },
+  {
+    "name": "South Bend",
+    "country": "USA",
+    "state": "IN",
+    "coordinates": [
+      -86.25199,
+      41.676355
+    ],
+    "visits": [
+      {
+        "date": "October 2007",
+        "description": "Boston College at Notre Dame"
+      }
+    ]
+  },
+  {
+    "name": "Louisville",
+    "country": "USA",
+    "state": "KY",
+    "coordinates": [
+      -85.758456,
+      38.252665
+    ],
+    "visits": [
+      {
+        "date": "May 2016",
+        "description": "Kentucky Derby"
+      }
+    ]
+  },
+  {
+    "name": "New Orleans",
+    "country": "USA",
+    "state": "LA",
+    "coordinates": [
+      -90.071532,
+      29.951066
+    ],
+    "visits": [
+      {
+        "date": "October 2012",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Trip with Tracy’s work"
+      }
+    ]
+  },
+  {
+    "name": "Ocean City",
+    "country": "USA",
+    "state": "MD",
+    "coordinates": [
+      -75.084906,
+      38.336503
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "College Park",
+    "country": "USA",
+    "state": "MD",
+    "coordinates": [
+      -76.93776,
+      38.336503
+    ],
+    "visits": [
+      {
+        "date": "November 2013",
+        "description": "Visited Scott, November 2013. Attended Syracuse at Maryland football game (http://scores.espn.go.com/ncf/boxscore?gameId=333130120)."
+      }
+    ]
+  },
+  {
+    "name": "Boston",
+    "country": "USA",
+    "state": "MA",
+    "coordinates": [
+      -71.05888,
+      42.360082
+    ],
+    "visits": [
+      {
+        "date": "2004-2008",
+        "description": "Attended Boston College from 2004-2008, countless trips back since. Also came here on a field trip in junior high."
+      }
+    ]
+  },
+  {
+    "name": "Cape Cod",
+    "country": "USA",
+    "state": "MA",
+    "coordinates": [
+      -70.320911,
+      41.699096
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Andover",
+    "country": "USA",
+    "state": "MA",
+    "coordinates": [
+      -71.136795,
+      42.658336
+    ],
+    "visits": [
+      {
+        "description": "Visited Adam Quinn numerous times"
+      }
+    ]
+  },
+  {
+    "name": "Martha’s Vineyard",
+    "country": "USA",
+    "state": "MA",
+    "coordinates": [
+      -70.645473,
+      41.380498
+    ],
+    "visits": [
+      {
+        "date": "September 2016",
+        "description": "Katie and Steve’s wedding"
+      }
+    ]
+  },
+  {
+    "name": "Ann Arbor",
+    "country": "USA",
+    "state": "MI",
+    "coordinates": [
+      -83.743038,
+      42.280826
+    ],
+    "visits": [
+      {
+        "description": "Visited aunt/uncle/cousins when young"
+      }
+    ]
+  },
+  {
+    "name": "Las Vegas",
+    "country": "USA",
+    "state": "NV",
+    "coordinates": [
+      -115.13983,
+      36.169941
+    ],
+    "visits": [
+      {
+        "date": "October 2011",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Trip with Tracy’s work"
+      },
+      {
+        "date": "2009",
+        "with": [
+          "Eddie",
+          "Bobby"
+        ],
+        "description": "In 2009 with Eddie, Bobby, etc."
+      }
+    ]
+  },
+  {
+    "name": "Bristol",
+    "country": "USA",
+    "state": "NH",
+    "coordinates": [
+      -71.736716,
+      43.59115
+    ],
+    "visits": [
+      {
+        "description": "Countless visits to Adam Quinn’s house on Newfound Lake"
+      }
+    ]
+  },
+  {
+    "name": "Hampstead",
+    "country": "USA",
+    "state": "NH",
+    "coordinates": [
+      -71.18098,
+      42.874488
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Manchester",
+    "country": "USA",
+    "state": "NH",
+    "coordinates": [
+      -71.454789,
+      42.99564
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Newark",
+    "country": "USA",
+    "state": "NJ",
+    "coordinates": [
+      -74.172367,
+      40.735657
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Hoboken",
+    "country": "USA",
+    "state": "NJ",
+    "coordinates": [
+      -74.032363,
+      40.743991
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Glen Rock",
+    "country": "USA",
+    "state": "NJ",
+    "coordinates": [
+      -74.132921,
+      40.962876
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Wyckoff",
+    "country": "USA",
+    "state": "NJ",
+    "coordinates": [
+      -74.172911,
+      41.009532
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Great River",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -73.157614,
+      40.72121
+    ],
+    "visits": [
+      {
+        "description": "Grew up here"
+      }
+    ]
+  },
+  {
+    "name": "New York",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -73.997641,
+      40.730904
+    ],
+    "visits": [
+      {
+        "description": "Where I live"
+      }
+    ]
+  },
+  {
+    "name": "Lake George",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -73.712341,
+      43.426181
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Albany",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -73.756232,
+      42.652579
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Southampton Beach",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -72.437587,
+      40.853712
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Montauk",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -71.954515,
+      41.035935
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Oheka Castle",
+    "country": "USA",
+    "state": "NY",
+    "coordinates": [
+      -73.448494,
+      40.828978
+    ],
+    "visits": [
+      {
+        "date": "July 2016",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Stayed here with Tracy"
+      }
+    ]
+  },
+  {
+    "name": "Charlotte",
+    "country": "USA",
+    "state": "NC",
+    "coordinates": [
+      -80.843127,
+      35.227087
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Youngstown",
+    "country": "USA",
+    "state": "OH",
+    "coordinates": [
+      -80.649519,
+      41.09978
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Bend",
+    "country": "USA",
+    "state": "OR",
+    "coordinates": [
+      -121.31531,
+      44.058173
+    ],
+    "visits": [
+      {
+        "date": "June 2010",
+        "description": "Visited Kurt Reinhart"
+      }
+    ]
+  },
+  {
+    "name": "Portland",
+    "country": "USA",
+    "state": "OR",
+    "coordinates": [
+      -122.676482,
+      45.523062
+    ],
+    "visits": [
+      {
+        "date": "June 2010",
+        "description": "Visited Kurt Reinhart"
+      }
+    ]
+  },
+  {
+    "name": "Hershey",
+    "country": "USA",
+    "state": "PA",
+    "coordinates": [
+      -76.650247,
+      40.285924
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Philadelphia",
+    "country": "USA",
+    "state": "PA",
+    "coordinates": [
+      -75.165222,
+      39.952584
+    ],
+    "visits": [
+      {
+        "date": "May 2014",
+        "with": [
+          "Friends"
+        ],
+        "description": "Visit with friends"
+      },
+      {
+        "date": "October 2015",
+        "description": "CocoaLove conference"
+      },
+      {
+        "date": "June 2016",
+        "description": "Steve’s bachelor party"
+      }
+    ]
+  },
+  {
+    "name": "Providence",
+    "country": "USA",
+    "state": "RI",
+    "coordinates": [
+      -71.412834,
+      41.823989
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Clemson",
+    "country": "USA",
+    "state": "SC",
+    "coordinates": [
+      -82.837365,
+      34.683438
+    ],
+    "visits": [
+      {
+        "date": "November 2007",
+        "description": "Boston College at Clemson"
+      }
+    ]
+  },
+  {
+    "name": "Charleston",
+    "country": "USA",
+    "state": "SC",
+    "coordinates": [
+      -79.931051,
+      32.776475
+    ],
+    "visits": [
+      {
+        "with": [
+          "Adam"
+        ],
+        "description": "A few times with Adam in college"
+      },
+      {
+        "date": "May 2017",
+        "description": "Adam and Heidi’s wedding"
+      }
+    ]
+  },
+  {
+    "name": "Columbia",
+    "country": "USA",
+    "state": "SC",
+    "coordinates": [
+      -81.034814,
+      34.00071
+    ],
+    "visits": [
+      {
+        "date": "October 2013",
+        "description": "Keith and Beth Dalick’s wedding"
+      },
+      {
+        "date": "May 2017",
+        "description": "Visit Keith/Beth/Leah"
+      }
+    ]
+  },
+  {
+    "name": "Hilton Head",
+    "country": "USA",
+    "state": "SC",
+    "coordinates": [
+      -80.752608,
+      32.216316
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "South Padre Island",
+    "country": "USA",
+    "state": "TX",
+    "coordinates": [
+      -97.168126,
+      26.11184
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Austin",
+    "country": "USA",
+    "state": "TX",
+    "coordinates": [
+      -97.743061,
+      30.267153
+    ],
+    "visits": [
+      {
+        "date": "October 2011",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Long weekend with Tracy"
+      },
+      {
+        "date": "May 26-29, 2015",
+        "description": "My bachelor party"
+      }
+    ]
+  },
+  {
+    "name": "Burlington",
+    "country": "USA",
+    "state": "VT",
+    "coordinates": [
+      -73.212072,
+      44.475882
+    ],
+    "visits": [
+      {
+        "date": "Summer of 2013",
+        "with": [
+          "Tracy"
+        ],
+        "description": "Came here for a long weekend with Tracy in the Summer of 2013"
+      }
+    ]
+  },
+  {
+    "name": "Charlottesville",
+    "country": "USA",
+    "state": "VA",
+    "coordinates": [
+      -78.476678,
+      38.029306
+    ],
+    "visits": [
+      {}
+    ]
+  },
+  {
+    "name": "Washington, DC",
+    "country": "USA",
+    "state": "DC",
+    "coordinates": [
+      -77.036871,
+      38.907192
+    ],
+    "visits": [
+      {
+        "description": "School visit in 8th grade"
+      },
+      {
+        "with": [
+          "Family"
+        ],
+        "description": "Trip with family"
+      },
+      {
+        "description": "Visit senior year of college"
+      },
+      {
+        "date": "October 2016",
+        "description": "SXSL festival"
+      }
+    ]
+  },
+  {
+    "name": "East Troy",
+    "country": "USA",
+    "state": "WI",
+    "coordinates": [
+      -88.405096,
+      42.785292
+    ],
+    "visits": [
+      {
+        "date": "July 2012",
+        "description": "Dave Brace’s bacelor party, July 2012. Attended this Dave Matthews Band concert (http://www.setlist.fm/setlist/dave-matthews-band/2012/alpine-valley-music-theatre-east-troy-wi-13df517d.html) at the Apline Valley Music Theatre"
+      }
+    ]
+  },
+  {
+    "name": "Acadia National Park",
+    "country": "USA",
+    "state": "ME",
+    "coordinates": [
+      -68.21,
+      44.35
+    ],
+    "visits": [
+      {
+        "date": "August 19–20, 2018"
+      }
+    ],
+    "poster": "parks/acadia.jpg",
+    "category": "park",
+    "markerOffset": [
+      1.55,
+      0.12
+    ]
+  },
+  {
+    "name": "Biscayne National Park",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -80.08,
+      25.65
+    ],
+    "visits": [
+      {
+        "date": "November 23, 2018"
+      }
+    ],
+    "poster": "parks/biscayne.jpg",
+    "category": "park",
+    "markerOffset": [
+      1.15,
+      0.98
+    ]
+  },
+  {
+    "name": "Everglades National Park",
+    "country": "USA",
+    "state": "FL",
+    "coordinates": [
+      -80.93,
+      25.32
+    ],
+    "visits": [
+      {
+        "date": "November 24, 2018"
+      }
+    ],
+    "poster": "parks/everglades.jpg",
+    "category": "park",
+    "markerOffset": [
+      -1.15,
+      0.98
+    ]
+  },
+  {
+    "name": "Grand Canyon National Park",
+    "country": "USA",
+    "state": "AZ",
+    "coordinates": [
+      -112.14,
+      36.06
+    ],
+    "visits": [
+      {
+        "date": "October 25–26, 2018"
+      }
+    ],
+    "poster": "parks/grand-canyon.jpg",
+    "category": "park",
+    "markerOffset": [
+      0,
+      -1.52
+    ]
+  },
+  {
+    "name": "George Town",
+    "country": "CYM",
+    "coordinates": [
+      -81.3677,
+      19.2866
+    ],
+    "visits": [
+      {
+        "date": "March 22–26, 2019"
+      }
+    ]
+  },
+  {
+    "name": "Providenciales",
+    "country": "TCA",
+    "coordinates": [
+      -72.2719,
+      21.7738
+    ],
+    "visits": [
+      {
+        "date": "April 15–19, 2025"
+      }
+    ]
+  },
+  {
+    "name": "Mexico City",
+    "country": "MEX",
+    "coordinates": [
+      -99.1332,
+      19.4326
+    ],
+    "visits": [
+      {
+        "date": "October 6–7, 2026"
+      }
+    ]
+  },
+  {
+    "name": "La Fortuna / Arenal",
+    "country": "CRI",
+    "coordinates": [
+      -84.6454,
+      10.471
+    ],
+    "visits": [
+      {
+        "date": "November 5–8, 2026"
+      }
+    ]
+  },
+  {
+    "name": "Tamarindo",
+    "country": "CRI",
+    "coordinates": [
+      -85.8371,
+      10.2993
+    ],
+    "visits": [
+      {
+        "date": "November 8–10, 2026"
+      }
+    ]
+  },
+  {
+    "name": "Salt Lake City",
+    "country": "USA",
+    "state": "UT",
+    "coordinates": [
+      -111.891,
+      40.7608
+    ],
+    "visits": [
+      {
+        "date": "March 15–20, 2022"
+      }
+    ]
+  },
+  {
+    "name": "Park City",
+    "country": "USA",
+    "state": "UT",
+    "coordinates": [
+      -111.498,
+      40.6461
+    ],
+    "visits": [
+      {
+        "date": "March 18–20, 2022"
+      }
+    ]
+  },
+  {
+    "name": "Jackson",
+    "country": "USA",
+    "state": "WY",
+    "coordinates": [
+      -110.7624,
+      43.4799
+    ],
+    "visits": [
+      {
+        "date": "September 10–14, 2024"
+      }
+    ]
+  },
+  {
+    "name": "Gardiner",
+    "country": "USA",
+    "state": "MT",
+    "coordinates": [
+      -110.7065,
+      45.0319
+    ],
+    "visits": [
+      {
+        "date": "September 15, 2024"
+      }
+    ]
+  },
+  {
+    "name": "Portland",
+    "country": "USA",
+    "state": "ME",
+    "coordinates": [
+      -70.2568,
+      43.6591
+    ],
+    "visits": [
+      {
+        "date": "August 21, 2018"
+      }
+    ]
+  },
+  {
+    "name": "Sedona",
+    "country": "USA",
+    "state": "AZ",
+    "coordinates": [
+      -111.761,
+      34.8697
+    ],
+    "visits": [
+      {
+        "date": "October 20–24, 2018"
+      }
+    ]
+  },
+  {
+    "name": "Nassau",
+    "country": "BHS",
+    "coordinates": [
+      -77.3431,
+      25.0443
+    ],
+    "visits": [
+      {
+        "date": "June 4–7, 2021"
+      }
+    ]
+  },
+  {
+    "name": "Whistler",
+    "country": "CAN",
+    "coordinates": [
+      -122.9574,
+      50.1163
+    ],
+    "visits": [
+      {
+        "date": "February 24–26, 2025"
+      }
+    ]
+  },
+  {
+    "name": "Palma de Mallorca",
+    "country": "ESP",
+    "coordinates": [
+      2.6502,
+      39.5696
+    ],
+    "visits": [
+      {
+        "date": "June 1–3, 2025"
+      }
+    ]
+  },
+  {
+    "name": "Reims",
+    "country": "FRA",
+    "coordinates": [
+      4.0317,
+      49.2583
+    ],
+    "visits": [
+      {
+        "date": "June 4–5, 2025"
+      }
+    ]
+  },
+  {
+    "name": "Annecy",
+    "country": "FRA",
+    "coordinates": [
+      6.1294,
+      45.8992
+    ],
+    "visits": [
+      {
+        "date": "June 6–8, 2025"
+      }
+    ]
+  },
+  {
+    "name": "Joshua Tree National Park",
+    "country": "USA",
+    "state": "CA",
+    "coordinates": [
+      -115.9,
+      33.87
+    ],
+    "visits": [
+      {
+        "date": "February 28–March 1, 2019"
+      }
+    ],
+    "poster": "parks/joshua-tree.jpg",
+    "category": "park",
+    "markerOffset": [
+      -1.4,
+      1.32
+    ]
+  },
+  {
+    "name": "Grand Teton National Park",
+    "country": "USA",
+    "state": "WY",
+    "coordinates": [
+      -110.7,
+      43.73
+    ],
+    "visits": [
+      {
+        "date": "September 11–14, 2024"
+      }
+    ],
+    "poster": "parks/grand-teton.jpg",
+    "category": "park",
+    "markerOffset": [
+      1.5,
+      -1.62
+    ]
+  },
+  {
+    "name": "Yellowstone National Park",
+    "country": "USA",
+    "state": "WY",
+    "coordinates": [
+      -110.5,
+      44.6
+    ],
+    "visits": [
+      {
+        "date": "September 14–15, 2024"
+      }
+    ],
+    "poster": "parks/yellowstone.jpg",
+    "category": "park",
+    "markerOffset": [
+      -1.1,
+      -1.76
+    ]
+  }
+]

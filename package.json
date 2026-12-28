@@ -1,0 +1,23 @@
+{
+  "name": "travel-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "d3-geo": "^3.1.2",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.96.0",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  }
+}

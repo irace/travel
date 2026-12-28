@@ -1,0 +1,447 @@
+[
+  {
+    "name": "Acadia",
+    "poster": "parks/acadia.jpg",
+    "states": [
+      "ME"
+    ]
+  },
+  {
+    "name": "American Samoa",
+    "poster": "parks/american-samoa.jpg",
+    "states": [
+      "AS"
+    ]
+  },
+  {
+    "name": "Arches",
+    "poster": "parks/arches.jpg",
+    "states": [
+      "UT"
+    ]
+  },
+  {
+    "name": "Badlands",
+    "poster": "parks/badlands.jpg",
+    "states": [
+      "SD"
+    ]
+  },
+  {
+    "name": "Big Bend",
+    "poster": "parks/big-bend.jpg",
+    "states": [
+      "TX"
+    ]
+  },
+  {
+    "name": "Biscayne",
+    "poster": "parks/biscayne.jpg",
+    "states": [
+      "FL"
+    ]
+  },
+  {
+    "name": "Black Canyon of the Gunnison",
+    "poster": "parks/black-canyon-of-the-gunnison.jpg",
+    "states": [
+      "CO"
+    ]
+  },
+  {
+    "name": "Bryce Canyon",
+    "poster": "parks/bryce-canyon.jpg",
+    "states": [
+      "UT"
+    ]
+  },
+  {
+    "name": "Canyonlands",
+    "poster": "parks/canyonlands.jpg",
+    "states": [
+      "UT"
+    ]
+  },
+  {
+    "name": "Capitol Reef",
+    "poster": "parks/capitol-reef.jpg",
+    "states": [
+      "UT"
+    ]
+  },
+  {
+    "name": "Carlsbad Caverns",
+    "poster": "parks/carlsbad-caverns.jpg",
+    "states": [
+      "NM"
+    ]
+  },
+  {
+    "name": "Channel Islands",
+    "poster": "parks/channel-islands.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Congaree",
+    "poster": "parks/congaree.jpg",
+    "states": [
+      "SC"
+    ]
+  },
+  {
+    "name": "Crater Lake",
+    "poster": "parks/crater-lake.jpg",
+    "states": [
+      "OR"
+    ]
+  },
+  {
+    "name": "Cuyahoga Valley",
+    "poster": "parks/cuyahoga-valley.jpg",
+    "states": [
+      "OH"
+    ]
+  },
+  {
+    "name": "Death Valley",
+    "poster": "parks/death-valley.jpg",
+    "states": [
+      "CA",
+      "NV"
+    ]
+  },
+  {
+    "name": "Denali",
+    "poster": "parks/denali.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Dry Tortugas",
+    "poster": "parks/dry-tortugas.jpg",
+    "states": [
+      "FL"
+    ]
+  },
+  {
+    "name": "Everglades",
+    "poster": "parks/everglades.jpg",
+    "states": [
+      "FL"
+    ]
+  },
+  {
+    "name": "Gates of the Arctic",
+    "poster": "parks/gates-of-the-arctic.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Gateway Arch",
+    "poster": "parks/gateway-arch.jpg",
+    "states": [
+      "MO"
+    ]
+  },
+  {
+    "name": "Glacier",
+    "poster": "parks/glacier.jpg",
+    "states": [
+      "MT"
+    ]
+  },
+  {
+    "name": "Glacier Bay",
+    "poster": "parks/glacier-bay.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Grand Canyon",
+    "poster": "parks/grand-canyon.jpg",
+    "states": [
+      "AZ"
+    ]
+  },
+  {
+    "name": "Grand Teton",
+    "poster": "parks/grand-teton.jpg",
+    "states": [
+      "WY"
+    ]
+  },
+  {
+    "name": "Great Basin",
+    "poster": "parks/great-basin.jpg",
+    "states": [
+      "NV"
+    ]
+  },
+  {
+    "name": "Great Sand Dunes",
+    "poster": "parks/great-sand-dunes.jpg",
+    "states": [
+      "CO"
+    ]
+  },
+  {
+    "name": "Great Smoky Mountains",
+    "poster": "parks/great-smoky-mountains.jpg",
+    "states": [
+      "NC",
+      "TN"
+    ]
+  },
+  {
+    "name": "Guadalupe Mountains",
+    "poster": "parks/guadalupe-mountains.jpg",
+    "states": [
+      "TX"
+    ]
+  },
+  {
+    "name": "Haleakalā",
+    "poster": "parks/haleakala.jpg",
+    "states": [
+      "HI"
+    ]
+  },
+  {
+    "name": "Hawaiʻi Volcanoes",
+    "poster": "parks/hawaii-volcanoes.jpg",
+    "states": [
+      "HI"
+    ]
+  },
+  {
+    "name": "Hot Springs",
+    "poster": "parks/hot-springs.jpg",
+    "states": [
+      "AR"
+    ]
+  },
+  {
+    "name": "Indiana Dunes",
+    "poster": "parks/indiana-dunes.jpg",
+    "states": [
+      "IN"
+    ]
+  },
+  {
+    "name": "Isle Royale",
+    "poster": "parks/isle-royale.jpg",
+    "states": [
+      "MI"
+    ]
+  },
+  {
+    "name": "Joshua Tree",
+    "poster": "parks/joshua-tree.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Katmai",
+    "poster": "parks/katmai.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Kenai Fjords",
+    "poster": "parks/kenai-fjords.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Kings Canyon",
+    "poster": "parks/kings-canyon.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Kobuk Valley",
+    "poster": "parks/kobuk-valley.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Lake Clark",
+    "poster": "parks/lake-clark.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Lassen Volcanic",
+    "poster": "parks/lassen-volcanic.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Mammoth Cave",
+    "poster": "parks/mammoth-cave.jpg",
+    "states": [
+      "KY"
+    ]
+  },
+  {
+    "name": "Mesa Verde",
+    "poster": "parks/mesa-verde.jpg",
+    "states": [
+      "CO"
+    ]
+  },
+  {
+    "name": "Mount Rainier",
+    "poster": "parks/mount-rainier.jpg",
+    "states": [
+      "WA"
+    ]
+  },
+  {
+    "name": "New River Gorge",
+    "poster": "parks/new-river-gorge.jpg",
+    "states": [
+      "WV"
+    ]
+  },
+  {
+    "name": "North Cascades",
+    "poster": "parks/north-cascades.jpg",
+    "states": [
+      "WA"
+    ]
+  },
+  {
+    "name": "Olympic",
+    "poster": "parks/olympic.jpg",
+    "states": [
+      "WA"
+    ]
+  },
+  {
+    "name": "Petrified Forest",
+    "poster": "parks/petrified-forest.jpg",
+    "states": [
+      "AZ"
+    ]
+  },
+  {
+    "name": "Pinnacles",
+    "poster": "parks/pinnacles.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Redwood",
+    "poster": "parks/redwood.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Rocky Mountain",
+    "poster": "parks/rocky-mountain.jpg",
+    "states": [
+      "CO"
+    ]
+  },
+  {
+    "name": "Saguaro",
+    "poster": "parks/saguaro.jpg",
+    "states": [
+      "AZ"
+    ]
+  },
+  {
+    "name": "Sequoia",
+    "poster": "parks/sequoia.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Shenandoah",
+    "poster": "parks/shenandoah.jpg",
+    "states": [
+      "VA"
+    ]
+  },
+  {
+    "name": "Theodore Roosevelt",
+    "poster": "parks/theodore-roosevelt.jpg",
+    "states": [
+      "ND"
+    ]
+  },
+  {
+    "name": "Virgin Islands",
+    "poster": "parks/virgin-islands.jpg",
+    "states": [
+      "VI"
+    ]
+  },
+  {
+    "name": "Voyageurs",
+    "poster": "parks/voyageurs.jpg",
+    "states": [
+      "MN"
+    ]
+  },
+  {
+    "name": "White Sands",
+    "poster": "parks/white-sands.jpg",
+    "states": [
+      "NM"
+    ]
+  },
+  {
+    "name": "Wind Cave",
+    "poster": "parks/wind-cave.jpg",
+    "states": [
+      "SD"
+    ]
+  },
+  {
+    "name": "Wrangell-St. Elias",
+    "poster": "parks/wrangell-st-elias.jpg",
+    "states": [
+      "AK"
+    ]
+  },
+  {
+    "name": "Yellowstone",
+    "poster": "parks/yellowstone.jpg",
+    "states": [
+      "ID",
+      "MT",
+      "WY"
+    ]
+  },
+  {
+    "name": "Yosemite",
+    "poster": "parks/yosemite.jpg",
+    "states": [
+      "CA"
+    ]
+  },
+  {
+    "name": "Zion",
+    "poster": "parks/zion.jpg",
+    "states": [
+      "UT"
+    ]
+  }
+]

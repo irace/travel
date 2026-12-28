@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Travel log</title>
+    <link rel="icon" href="./logo.svg" />
+  </head>
+  <body>
+    <header>
+      <div id="finder">
+        <div class="row">
+          <i data-icon="search"></i
+          ><input
+            type="search"
+            id="search"
+            aria-label="Search places and parks"
+            placeholder="Search map…"
+            autocomplete="off"
+          /><input
+            id="parkSearch"
+            type="search"
+            placeholder="Search parks…"
+            aria-label="Search parks"
+            autocomplete="off"
+            hidden
+          /><button id="list" aria-label="Browse places">
+            <i data-icon="list"></i>
+          </button>
+        </div>
+        <div id="results" class="float" hidden></div>
+      </div>
+      <button id="people" class="box">
+        <i data-icon="users"></i><span>Me</span><i data-icon="chevron-down"></i>
+      </button>
+      <div id="mode">
+        <button id="flat" aria-pressed="true"><i data-icon="map"></i>Map</button
+        ><button id="sphere" aria-pressed="false">
+          <i data-icon="globe"></i>Globe
+        </button>
+        <button id="parks" aria-pressed="false">
+          <i data-icon="trees"></i>Parks
+        </button>
+      </div>
+    </header>
+    <div class="views">
+      <main id="mapView">
+        <div id="map" aria-label="Travel map"></div>
+        <canvas></canvas>
+        <div id="legend" class="float"></div>
+        <div id="tools">
+          <button
+            id="reset"
+            class="float"
+            aria-label="Reset view"
+            title="Reset view"
+          >
+            <i data-icon="locate"></i>
+          </button>
+          <div class="float">
+            <button id="in" aria-label="Zoom in">
+              <i data-icon="plus"></i></button
+            ><button id="out" aria-label="Zoom out">
+              <i data-icon="minus"></i>
+            </button>
+          </div>
+        </div>
+        <div id="tip" class="float" hidden></div>
+        <div class="float" hidden id="empty">
+          No visits match this filter<button>Show all</button>
+        </div>
+      </main>
+      <main id="gallery" hidden>
+        <div class="collection">
+          <div class="galleryHead">
+            <div>
+              <h1>U.S. National Parks</h1>
+              <div class="progress">
+                <span id="tally"></span
+                ><progress aria-label="National parks visited"></progress>
+              </div>
+            </div>
+            <div id="scope">
+              <button aria-pressed="true">All</button
+              ><button aria-pressed="false">Visited</button>
+            </div>
+          </div>
+          <div id="posters"></div>
+          <p id="noParks" hidden></p>
+          <footer>
+            Posters by
+            <a href="https://www.andersondesigngroupstore.com/"
+              >Anderson Design Group</a
+            >
+          </footer>
+        </div>
+      </main>
+    </div>
+    <div id="menu" class="float" hidden></div>
+    <dialog></dialog>
+    <script type="module" src="./src.js"></script>
+  </body>
+</html>
