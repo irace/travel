@@ -4,7 +4,7 @@ Run `npm ci` and `npm run dev`. The site uses Leaflet for the flat map, D3 for t
 
 ## Maintain the map
 
-The site is read-only. Edit [public/travel.json](public/travel.json) and rebuild to publish changes. This version ignores any edits saved by older versions in browser storage and leaves the stored data untouched.
+The site is read-only. Edit [public/travel.json](public/travel.json) and push to `main` to publish changes. This version ignores any edits saved by older versions in browser storage and leaves the stored data untouched.
 
 Drag or scroll with two fingers to pan the map or rotate the globe. Pinch, double-click, double-tap or use the zoom buttons to zoom. Visited regions and numbered pins show all matching visits in one view. Search covers recorded places, countries and US states. The legend toggles each layer.
 
@@ -44,7 +44,9 @@ With Google Chrome installed, run `npx playwright install webkit`. Start `npm ru
 
 Use `node pan-check.mjs` to compare panning at the initial and widest zoom. Use `node bench.mjs` against the development server to compare simulated globe rotation with idle frame intervals.
 
-The public site is [travel.irace.dev](https://travel.irace.dev/). Keep `public/CNAME` in each build. GitHub Pages serves the root of the [travel-site branch](https://github.com/irace/travel/tree/travel-site). The original site remains on `gh-pages`. Run `npm run build` and publish the contents of `dist/` to `travel-site`, preserving the branch’s `CNAME` file if present. Relative asset paths support a repository subdirectory such as `/travel/`. Anyone with access to the published site can read the entire bundled JSON, including notes and names, regardless of the selected filter.
+Every push to `main` runs the [Pages workflow](.github/workflows/pages.yml) on Node 24. It runs `npm ci` and `npm run build`, then publishes `dist/` to [travel.irace.dev](https://travel.irace.dev/). Check [deployment status](https://github.com/irace/travel/actions/workflows/pages.yml) or rerun the workflow there. The original site remains on `gh-pages` and the previous compiled site on `travel-site`.
+
+Anyone can read the entire bundled JSON, including notes and names, regardless of the selected filter.
 
 Boundary files are derived from [World Atlas](https://github.com/topojson/world-atlas) (Natural Earth, 1:50m) and [US Atlas](https://github.com/topojson/us-atlas) (US Census Bureau, 1:10m). The coordinates and travel notes are independent of the basemap.
 
